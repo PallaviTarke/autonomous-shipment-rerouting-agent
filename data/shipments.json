@@ -1,0 +1,42 @@
+[
+    {
+        "shipment_id": "SHP101",
+        "source": "Mumbai",
+        "destination": "Pune",
+        "delay": "3 Hours",
+        "reason": "Road Accident",
+        "expected_reroute": true
+    },
+    {
+        "shipment_id": "SHP102",
+        "source": "Delhi",
+        "destination": "Jaipur",
+        "delay": "2 Hours",
+        "reason": "Heavy Rain",
+        "expected_reroute": true
+    },
+    {
+        "shipment_id": "SHP103",
+        "source": "Bangalore",
+        "destination": "Chennai",
+        "delay": "4 Hours",
+        "reason": "Vehicle Breakdown",
+        "expected_reroute": true
+    },
+    {
+        "shipment_id": "SHP104",
+        "source": "Hyderabad",
+        "destination": "Nagpur",
+        "delay": "5 Hours",
+        "reason": "Flooded Highway",
+        "expected_reroute": true
+    },
+    {
+        "shipment_id": "SHP105",
+        "source": "Ahmedabad",
+        "destination": "Surat",
+        "delay": "1 Hour",
+        "reason": "Traffic Congestion",
+        "expected_reroute": false
+    }
+]

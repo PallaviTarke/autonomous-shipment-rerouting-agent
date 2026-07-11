@@ -1,0 +1,39 @@
+{
+    "model": "gemini",
+    "execution_time": 19.97,
+    "alert_analysis": {
+        "issue": "3-hour delay due to a road accident",
+        "severity": "Medium",
+        "reroute_required": true
+    },
+    "route_planning": {
+        "routes": [
+            {
+                "route": "Mumbai -> Panvel -> Khopoli -> Lonavala -> Khandala -> Kamshet -> Pune (via Old Mumbai-Pune Highway)",
+                "eta": "4 hours 0 minutes",
+                "cost": "INR 4200"
+            },
+            {
+                "route": "Mumbai -> Panvel -> Pen -> Pali -> Tamhini Ghat -> Mulshi -> Pune",
+                "eta": "5 hours 0 minutes",
+                "cost": "INR 5000"
+            }
+        ]
+    },
+    "decision": {
+        "recommended_route": "Mumbai -> Panvel -> Khopoli -> Lonavala -> Khandala -> Kamshet -> Pune (via Old Mumbai-Pune Highway)",
+        "reason": "This route is both faster and more cost-effective. It has an estimated travel time of 4 hours and a cost of INR 4200, compared to the alternative route's 5 hours and INR 5000. The Old Mumbai-Pune Highway is a well-established and generally efficient route for this journey.",
+        "confidence": "High"
+    },
+    "tool_execution": {
+        "tool_name": "reroute_shipment",
+        "attempts": 1,
+        "recovered_from_error": false,
+        "result": {
+            "shipment_id": "SHP101",
+            "new_route": "Mumbai -> Panvel -> Khopoli -> Lonavala -> Khandala -> Kamshet -> Pune (via Old Mumbai-Pune Highway)",
+            "status": "REROUTED",
+            "execution_success": true
+        }
+    }
+}

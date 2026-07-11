@@ -1,0 +1,3 @@
+model,average_execution_time,workflow_success_rate,decision_accuracy_completed_runs,average_tool_attempts
+gemini,16.722,100.0,100.0,0.8
+qwen,5.234,100.0,80.0,1.0

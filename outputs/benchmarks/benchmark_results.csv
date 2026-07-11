@@ -1,0 +1,11 @@
+shipment_id,model,expected_reroute,predicted_reroute,decision_correct,execution_time,severity,routes_generated,confidence,tool_execution_success,tool_attempts,error_recovery,workflow_status,workflow_success,error
+SHP101,gemini,True,True,True,19.83,Medium,2,High,True,1,False,REROUTED,True,
+SHP101,qwen,True,True,True,5.81,Medium,2,High,True,1,False,REROUTED,True,
+SHP102,gemini,True,True,True,19.72,Medium,2,High,True,1,False,REROUTED,True,
+SHP102,qwen,True,True,True,4.54,Medium,2,High,True,1,False,REROUTED,True,
+SHP103,gemini,True,True,True,12.83,High,2,High,True,1,False,REROUTED,True,
+SHP103,qwen,True,True,True,4.32,Medium,2,High,True,1,False,REROUTED,True,
+SHP104,gemini,True,True,True,18.88,High,2,High,True,1,False,REROUTED,True,
+SHP104,qwen,True,True,True,4.55,High,2,High,True,1,False,REROUTED,True,
+SHP105,gemini,False,False,True,12.35,Medium,0,,,0,False,NO_REROUTE,True,
+SHP105,qwen,False,True,False,6.95,Medium,2,High,True,1,False,REROUTED,True,

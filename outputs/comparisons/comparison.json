@@ -1,0 +1,32 @@
+{
+    "metrics": {
+        "execution_time": {
+            "gemini": 19.97,
+            "qwen": 6.73
+        },
+        "confidence": {
+            "gemini": "High",
+            "qwen": "High"
+        },
+        "reroute_required": {
+            "gemini": true,
+            "qwen": true
+        },
+        "number_of_routes": {
+            "gemini": 2,
+            "qwen": 2
+        },
+        "tool_execution_success": {
+            "gemini": true,
+            "qwen": true
+        },
+        "tool_attempts": {
+            "gemini": 1,
+            "qwen": 1
+        },
+        "error_recovery": {
+            "gemini": false,
+            "qwen": false
+        }
+    }
+}
